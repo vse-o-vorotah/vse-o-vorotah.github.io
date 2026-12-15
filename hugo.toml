@@ -1,5 +1,5 @@
 baseURL = "https://vse-o-vorotah.github.io/"
-languageCode = "ru"
+locale = "ru"
 defaultContentLanguage = "ru"
 title = "Ворота и автоматика — база знаний"
 theme = "PaperMod"
