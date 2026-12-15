@@ -1,0 +1,37 @@
+baseURL = "https://vse-o-vorotah.github.io/"
+languageCode = "ru"
+defaultContentLanguage = "ru"
+title = "Ворота и автоматика — база знаний"
+theme = "PaperMod"
+
+[markup]
+  [markup.highlight]
+    style = "monokai"
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  description = "Инженерная база знаний по воротам, автоматике и перегрузочному оборудованию"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+
+[params.homeInfoParams]
+  Title = "Ворота и автоматика: расчёты, выбор, неисправности"
+  Content = "Практические руководства по секционным, откатным и распашным воротам, автоматике, шлагбаумам и ролиствням. Калькуляторы, таблицы совместимости и разбор реальных неисправностей."
+
+[[menu.main]]
+  name = "Автоматика"
+  url = "/avtomatika/"
+  weight = 1
+
+[[menu.main]]
+  name = "Откатные ворота"
+  url = "/otkatnye/"
+  weight = 2
+
+[[menu.main]]
+  name = "Секционные ворота"
+  url = "/sektsionnye/"
+  weight = 3

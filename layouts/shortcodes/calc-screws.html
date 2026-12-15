@@ -1,0 +1,25 @@
+<div class="calc-box" style="border:1px solid #ddd;border-radius:8px;padding:16px;max-width:480px;">
+  <h4 style="margin-top:0;">Калькулятор саморезов для обшивки</h4>
+  <label>Количество листов профнастила:</label>
+  <input type="number" id="calc-sheets" min="1" value="4" style="width:80px;margin:0 8px;">
+  <label>Креплений на лист:</label>
+  <input type="number" id="calc-per" min="1" value="8" style="width:60px;margin:0 8px;">
+  <p style="font-size:18px;">Нужно саморезов: <strong id="calc-result">32</strong> шт.</p>
+  <p style="font-size:12px;color:#666;">Рекомендуется брать с запасом 10% на брак: <span id="calc-zapas">35</span> шт.</p>
+</div>
+<script>
+(function() {
+  var s = document.getElementById('calc-sheets'),
+      p = document.getElementById('calc-per'),
+      r = document.getElementById('calc-result'),
+      z = document.getElementById('calc-zapas');
+  function upd() {
+    var total = (parseInt(s.value)||0) * (parseInt(p.value)||0);
+    r.textContent = total;
+    z.textContent = Math.ceil(total * 1.1);
+  }
+  s.addEventListener('input', upd);
+  p.addEventListener('input', upd);
+  upd();
+})();
+</script>

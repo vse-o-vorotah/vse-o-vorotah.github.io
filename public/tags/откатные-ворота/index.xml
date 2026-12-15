@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Откатные Ворота on Ворота и автоматика — база знаний</title>
+    <link>http://localhost:1313/tags/%D0%BE%D1%82%D0%BA%D0%B0%D1%82%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0/</link>
+    <description>Recent content in Откатные Ворота on Ворота и автоматика — база знаний</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%D0%BE%D1%82%D0%BA%D0%B0%D1%82%D0%BD%D1%8B%D0%B5-%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Как выбрать привод для откатных ворот</title>
+      <link>http://localhost:1313/posts/kak-vybrat-privod-otkatnyh-vorot/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/kak-vybrat-privod-otkatnyh-vorot/</guid>
+      <description>&lt;p&gt;Привод для откатных ворот подбирается по трём параметрам: весу полотна, ширине проёма и интенсивности использования.&lt;/p&gt;
+&lt;h2 id=&#34;с-чего-начать&#34;&gt;С чего начать&lt;/h2&gt;
+&lt;p&gt;Вес полотна бытовых откатных ворот обычно составляет 60–120 кг при ширине 3–4 м. К этому весу добавляется запас 30% на обшивку профнастилом и зимние нагрузки.&lt;/p&gt;
+&lt;h2 id=&#34;таблица-подбора&#34;&gt;Таблица подбора&lt;/h2&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Вес полотна&lt;/th&gt;
+					&lt;th&gt;Ширина проёма&lt;/th&gt;
+					&lt;th&gt;Минимальный привод&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;до 100 кг&lt;/td&gt;
+					&lt;td&gt;до 4 м&lt;/td&gt;
+					&lt;td&gt;бытовой класс&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;100–200 кг&lt;/td&gt;
+					&lt;td&gt;до 5 м&lt;/td&gt;
+					&lt;td&gt;полупромышленный&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;200–400 кг&lt;/td&gt;
+					&lt;td&gt;до 6 м&lt;/td&gt;
+					&lt;td&gt;промышленный&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;частая-ошибка&#34;&gt;Частая ошибка&lt;/h2&gt;
+&lt;p&gt;Привод ставят «впритык» по весу. При обледенении полотна нагрузка вырастает, и привод начинает срабатывать по защите. Всегда берите запас минимум 30%.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
