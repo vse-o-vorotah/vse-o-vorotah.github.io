@@ -8,32 +8,14 @@
     <language>ru</language>
     <atom:link href="http://localhost:1313/sektsionnye/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title></title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/alutech/</link>
+      <title>Как замерить проём секционных ворот</title>
+      <link>http://localhost:1313/sektsionnye/zamer/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/alutech/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/doorhan/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/doorhan/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/hoorman/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/hoorman/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</guid>
-      <description></description>
+      <guid>http://localhost:1313/sektsionnye/zamer/</guid>
+      <description>&lt;h1 id=&#34;как-правильно-замерить-проём-для-секционных-ворот&#34;&gt;Как правильно замерить проём для секционных ворот&lt;/h1&gt;
+&lt;p&gt;Точный замер — половина успеха монтажа. Если ошибиться хотя бы на 10–20 мм, ворота могут не встать в проём или появятся щели, через которые будет уходить тепло. Ниже — пошаговый алгоритм, который используют монтажники.&lt;/p&gt;
+&lt;h2 id=&#34;что-нужно-измерить-обязательные-параметры&#34;&gt;Что нужно измерить (обязательные параметры)&lt;/h2&gt;
+&lt;p&gt;Для заказа секционных ворот нужны 4 ключевых размера. Измеряй &lt;strong&gt;в трёх точках&lt;/strong&gt;: слева, по центру, справа (или сверху/снизу, где уместно). Берём &lt;strong&gt;минимальное&lt;/strong&gt; значение — это и будет рабочий размер.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Дополнительные опции секционных ворот</title>
@@ -54,14 +36,6 @@
 &lt;p&gt;Родина секционных ворот — США. В 1919 году изобретатель Оуэн Даутрик подал заявку на патент «откидывающейся гибкой» двери, которая не мешала бы выезду автомобиля. В 1921 году он объединился с предпринимателем К. Г. Джонсоном из Детройта: вместе они основали компанию Dautrick-Johnson Mfg. Co. и довели идею до серийного производства. Позже Джонсон выкупил долю партнёра, а компания превратилась в знаменитую Overhead Door Corporation.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Как замерить проём секционных ворот</title>
-      <link>http://localhost:1313/sektsionnye/zamer/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/zamer/</guid>
-      <description>&lt;h1 id=&#34;как-замерить-проём-секционных-ворот&#34;&gt;Как замерить проём секционных ворот&lt;/h1&gt;
-&lt;p&gt;Страница в разработке. Информация появится здесь в ближайшее время.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Панорамные секционные ворота</title>
       <link>http://localhost:1313/sektsionnye/panoramnye/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -78,14 +52,6 @@
 &lt;p&gt;Распашные ворота — привычное решение, но для гаражей, складов и боксов всё чаще выбирают секционные. Ниже — сравнение по ключевым параметрам, которое поможет клиенту быстро понять, почему это разумный выбор.&lt;/p&gt;
 &lt;h2 id=&#34;главное-преимущество-экономия-места&#34;&gt;Главное преимущество: экономия места&lt;/h2&gt;
 &lt;p&gt;Секционные ворота уходят вверх под потолок и не требуют свободного пространства перед проёмом. Распашным нужно место на открытие створок — минимум по 1–1,5 м с каждой стороны, а часто и больше. В тесном гараже или на узкой площадке это критично.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Производители секционных ворот</title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/</guid>
-      <description>&lt;h1 id=&#34;производители-секционных-ворот&#34;&gt;Производители секционных ворот&lt;/h1&gt;
-&lt;p&gt;Страница в разработке. Информация появится здесь в ближайшее время.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Сравнительные характеристики ворот у поставщиков</title>

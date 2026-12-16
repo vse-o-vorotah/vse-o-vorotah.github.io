@@ -6,6 +6,8 @@
   </url><url>
     <loc>http://localhost:1313/sektsionnye/</loc>
   </url><url>
+    <loc>http://localhost:1313/sektsionnye/zamer/</loc>
+  </url><url>
     <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
@@ -26,6 +28,8 @@
   </url><url>
     <loc>http://localhost:1313/posts/content/posts/</loc>
   </url><url>
+    <loc>http://localhost:1313/sektsionnye/proizvoditeli/</loc>
+  </url><url>
     <loc>http://localhost:1313/sektsionnye/proizvoditeli/alutech/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/proizvoditeli/doorhan/</loc>
@@ -42,8 +46,6 @@
   </url><url>
     <loc>http://localhost:1313/sektsionnye/istoriya/</loc>
   </url><url>
-    <loc>http://localhost:1313/sektsionnye/zamer/</loc>
-  </url><url>
     <loc>http://localhost:1313/kontakty/</loc>
   </url><url>
     <loc>http://localhost:1313/otkatnye/</loc>
@@ -55,8 +57,6 @@
     <loc>http://localhost:1313/poleznoe/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/preimuschestva/</loc>
-  </url><url>
-    <loc>http://localhost:1313/sektsionnye/proizvoditeli/</loc>
   </url><url>
     <loc>http://localhost:1313/raspashnye/</loc>
   </url><url>
