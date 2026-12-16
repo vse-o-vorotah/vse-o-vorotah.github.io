@@ -1,4 +1,4 @@
-/* Фото-фон только на главной: работает там, где есть наш блок */
+/* Фото-фон только на главной */
 body:has(.home-header-wrapper)::before {
   content: '';
   position: fixed;
@@ -10,20 +10,30 @@ body:has(.home-header-wrapper)::before {
   z-index: -2;
 }
 
-/* Затемнение поверх фото, чтобы текст читался */
+/* Лёгкое затемнение фото (текст теперь на белом, так что слабое достаточно) */
 body:has(.home-header-wrapper)::after {
   content: '';
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(0, 0, 0, 0.2);
   z-index: -1;
 }
 
-/* Текст шапки сайта и блока — белым, чтобы был виден на фото */
-body:has(.home-header-wrapper) .header,
-body:has(.home-header-wrapper) .footer,
-body:has(.home-header-wrapper) .home-header-wrapper {
-  color: #ffffff;
+/* Белая подложка под основным контентом */
+body:has(.home-header-wrapper) .main {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
 }
 
-/* Сами карточки статей остаются на своей подложке и читаются как раньше */
+/* Шапка и подвал — белый фон, чтобы читались на фото */
+body:has(.home-header-wrapper) .header,
+body:has(.home-header-wrapper) .footer {
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+/* Текст внутри блока-шапки — тёмный, раз фон под ним белый */
+.home-header-wrapper {
+  color: #1a1a1a;
+}
