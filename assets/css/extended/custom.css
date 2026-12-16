@@ -38,7 +38,12 @@ body:has(.home-header-wrapper) .footer {
   color: #1a1a1a;
 }
 
-/* Шапка сайта на всю ширину экрана */
+/* Снимаем ограничение ширины у обёртки шапки */
+.top {
+  max-width: 100%;
+}
+
+/* И у самой шапки на всякий случай */
 .header {
   max-width: 100%;
   padding-left: 2rem;
