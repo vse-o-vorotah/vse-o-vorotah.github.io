@@ -107,14 +107,55 @@
 <noscript><div><img src="https://mc.yandex.ru/watch/115110486" style="position:absolute; left:-9999px;" alt=""></div></noscript>
 
 
-
 <style>
+   
   .header-nav,
   .top,
   .header {
     max-width: 100% !important;
   }
+
+   
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: url('/images/hero.jpg') center / cover no-repeat;
+    z-index: -2;
+  }
+
+   
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+  }
+
+   
+  .main {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+
+   
+  .header,
+  .footer {
+    background-color: #ffffff;
+    border-radius: 8px;
+  }
+
+   
+  .home-header-wrapper {
+    color: #1a1a1a;
+  }
 </style>
+
 
 </head>
 <body id="top">
