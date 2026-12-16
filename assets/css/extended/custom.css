@@ -37,3 +37,10 @@ body:has(.home-header-wrapper) .footer {
 .home-header-wrapper {
   color: #1a1a1a;
 }
+
+/* Шапка сайта на всю ширину экрана */
+.header {
+  max-width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
