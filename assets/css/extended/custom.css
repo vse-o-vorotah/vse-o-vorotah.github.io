@@ -49,3 +49,8 @@ body:has(.home-header-wrapper) .footer {
   padding-left: 2rem;
   padding-right: 2rem;
 }
+.nav,
+.top,
+.header {
+  max-width: 100%;
+}
