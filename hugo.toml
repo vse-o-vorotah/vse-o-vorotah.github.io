@@ -16,7 +16,6 @@ theme = "PaperMod"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowPostNavLinks = true
-  customCSS = ["assets/css/custom.css"]
   
 [params.homeInfoParams]
   Title = "База знаний по воротам и автоматике"
