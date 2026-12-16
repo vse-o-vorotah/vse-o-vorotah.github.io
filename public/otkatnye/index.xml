@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Откатные ворота on Ворота и автоматика — база знаний</title>
+    <link>http://localhost:1313/otkatnye/</link>
+    <description>Recent content in Откатные ворота on Ворота и автоматика — база знаний</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <atom:link href="http://localhost:1313/otkatnye/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
