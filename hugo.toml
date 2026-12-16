@@ -41,16 +41,46 @@ theme = "PaperMod"
 
 
 [[menu.main]]
-  name = "Автоматика"
-  url = "/avtomatika/"
+  name = "О сайте"
+  pageRef = "/about/"
   weight = 1
 
 [[menu.main]]
-  name = "Откатные ворота"
-  url = "/otkatnye/"
+  name = "Секционные ворота"
+  pageRef = "/sektsionnye/"
   weight = 2
 
 [[menu.main]]
-  name = "Секционные ворота"
-  url = "/sektsionnye/"
+  name = "Откатные ворота"
+  pageRef = "/otkatnye/"
   weight = 3
+
+[[menu.main]]
+  name = "Распашные ворота"
+  pageRef = "/raspashnye/"
+  weight = 4
+
+[[menu.main]]
+  name = "Рольставни"
+  pageRef = "/rolstavni/"
+  weight = 5
+
+[[menu.main]]
+  name = "Автоматика и шлагбаумы"
+  pageRef = "/avtomatika/"
+  weight = 6
+
+[[menu.main]]
+  name = "Перегрузочное и складское оборудование"
+  pageRef = "/peregruzka/"
+  weight = 7
+
+[[menu.main]]
+  name = "Полезная информация"
+  pageRef = "/poleznoe/"
+  weight = 8
+
+[[menu.main]]
+  name = "Контакты"
+  pageRef = "/kontakty/"
+  weight = 9
