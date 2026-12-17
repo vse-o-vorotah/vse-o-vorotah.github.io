@@ -19,6 +19,17 @@
 &lt;p&gt;Для заказа секционных ворот нужны 4 ключевых размера. Измеряй &lt;strong&gt;в трёх точках&lt;/strong&gt;: слева, по центру, справа (или сверху/снизу, где уместно). Берём &lt;strong&gt;минимальное&lt;/strong&gt; значение — это и будет рабочий размер.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Типы подъёмов секционных ворот</title>
+      <link>http://localhost:1313/sektsionnye/tipy-podemov/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/sektsionnye/tipy-podemov/</guid>
+      <description>&lt;h1 id=&#34;типы-подъёмов-секционных-ворот-какой-выбрать&#34;&gt;Типы подъёмов секционных ворот: какой выбрать&lt;/h1&gt;
+&lt;p&gt;Тип подъёма — это траектория, по которой движется полотно ворот при открытии. От него напрямую зависят требования к притолоке (расстоянию от верха проёма до потолка) и к боковым простенкам.&lt;/p&gt;
+&lt;p&gt;Представленные ниже типы подъёмов предназначены для ворот гаражной серии. Для промышленных ворот применяются иные конструктивные решения — они подбираются индивидуально под объект.&lt;/p&gt;
+&lt;h2 id=&#34;стандартный-подъём&#34;&gt;Стандартный подъём&lt;/h2&gt;
+&lt;p&gt;Это «классика» для большинства гаражей с нормальной высотой потолка. Полотно сначала поднимается вертикально, потом плавно переходит в горизонтальное положение под потолком.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Как выбрать привод для откатных ворот</title>
       <link>http://localhost:1313/posts/kak-vybrat-privod-otkatnyh-vorot/</link>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
@@ -85,6 +96,13 @@
       <description></description>
     </item>
     <item>
+      <title></title>
+      <link>http://localhost:1313/sektsionnye/sravnenie-proizvoditeley/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/sektsionnye/sravnenie-proizvoditeley/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Дополнительные опции секционных ворот</title>
       <link>http://localhost:1313/sektsionnye/dopolnitelnye-opcii/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -126,14 +144,6 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/sektsionnye/sravnenie/</guid>
       <description>&lt;h1 id=&#34;сравнительные-характеристики-ворот-у-поставщиков&#34;&gt;Сравнительные характеристики ворот у поставщиков&lt;/h1&gt;
-&lt;p&gt;Страница в разработке. Информация появится здесь в ближайшее время.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Типы подъёмов секционных ворот</title>
-      <link>http://localhost:1313/sektsionnye/tipy-podemov/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/tipy-podemov/</guid>
-      <description>&lt;h1 id=&#34;типы-подъёмов-секционных-ворот&#34;&gt;Типы подъёмов секционных ворот&lt;/h1&gt;
 &lt;p&gt;Страница в разработке. Информация появится здесь в ближайшее время.&lt;/p&gt;</description>
     </item>
   </channel>
