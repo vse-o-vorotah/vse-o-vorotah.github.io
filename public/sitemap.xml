@@ -8,7 +8,13 @@
   </url><url>
     <loc>http://localhost:1313/sektsionnye/zamer/</loc>
   </url><url>
+    <loc>http://localhost:1313/sektsionnye/dopolnitelnye-opcii/</loc>
+  </url><url>
     <loc>http://localhost:1313/sektsionnye/tipy-podemov/</loc>
+  </url><url>
+    <loc>http://localhost:1313/sektsionnye/panoramnye/</loc>
+  </url><url>
+    <loc>http://localhost:1313/sektsionnye/sravnenie-proizvoditeley/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/proizvoditeli/</loc>
   </url><url>
@@ -40,21 +46,15 @@
   </url><url>
     <loc>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</loc>
   </url><url>
-    <loc>http://localhost:1313/sektsionnye/sravnenie-proizvoditeley/</loc>
-  </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>
     <loc>http://localhost:1313/avtomatika/</loc>
-  </url><url>
-    <loc>http://localhost:1313/sektsionnye/dopolnitelnye-opcii/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/istoriya/</loc>
   </url><url>
     <loc>http://localhost:1313/kontakty/</loc>
   </url><url>
     <loc>http://localhost:1313/otkatnye/</loc>
-  </url><url>
-    <loc>http://localhost:1313/sektsionnye/panoramnye/</loc>
   </url><url>
     <loc>http://localhost:1313/peregruzka/</loc>
   </url><url>

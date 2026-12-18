@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vse-o-vorotah.github.io/sitemap.xml
