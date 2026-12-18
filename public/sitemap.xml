@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/sektsionnye/proizvoditeli/alutech/</loc>
+  </url><url>
     <loc>http://localhost:1313/about/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/</loc>
@@ -37,8 +39,6 @@
     <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/content/posts/</loc>
-  </url><url>
-    <loc>http://localhost:1313/sektsionnye/proizvoditeli/alutech/</loc>
   </url><url>
     <loc>http://localhost:1313/sektsionnye/proizvoditeli/doorhan/</loc>
   </url><url>
