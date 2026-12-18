@@ -1,5 +1,58 @@
-﻿.nav,
+/* Фото-фон только на главной */
+body:has(.home-header-wrapper)::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: url('/images/hero.jpg') center / cover no-repeat;
+  z-index: -2;
+}
+
+/* Лёгкое затемнение фото (текст теперь на белом, так что слабое достаточно) */
+body:has(.home-header-wrapper)::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: -1;
+}
+
+/* Белая подложка под основным контентом */
+body:has(.home-header-wrapper) .main {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+/* Шапка и подвал — белый фон, чтобы читались на фото */
+body:has(.home-header-wrapper) .header,
+body:has(.home-header-wrapper) .footer {
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+/* Текст внутри блока-шапки — тёмный, раз фон под ним белый */
+.home-header-wrapper {
+  color: #1a1a1a;
+}
+
+/* Снимаем ограничение ширины у обёртки шапки */
+.top {
+  max-width: 100%;
+}
+
+/* И у самой шапки на всякий случай */
+.header {
+  max-width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.nav,
 .top,
 .header {
   max-width: 100% !important;
 }
+
