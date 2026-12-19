@@ -12,4 +12,4 @@ weight: 7
 - [DoorHan](doorhan/)
 - [Riterna](riterna/)
 - [Zaiger](zaiger/)
-- [Hörmann](hormann/)
+- [Hörmann](hoorman/)
