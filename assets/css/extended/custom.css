@@ -56,3 +56,12 @@ body:has(.home-header-wrapper) .footer {
   max-width: 100% !important;
 }
 
+/* Расширяем колонку текста на страницах статей */
+:root {
+  --main-width: 1050px;
+}
+
+/* Подстраховка, если тема ограничивает ширину напрямую */
+.post-content {
+  max-width: 1050px;
+}

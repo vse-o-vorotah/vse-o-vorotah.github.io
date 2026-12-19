@@ -126,13 +126,6 @@
 &lt;p&gt;Привод ставят «впритык» по весу. При обледенении полотна нагрузка вырастает, и привод начинает срабатывать по защите. Всегда берите запас минимум 30%.&lt;/p&gt;</description>
     </item>
     <item>
-      <title></title>
-      <link>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>История секционных ворот</title>
       <link>http://localhost:1313/sektsionnye/istoriya/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -165,6 +158,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/sektsionnye/proizvoditeli/hoorman/</guid>
       <description>Разбор секционных ворот Hörmann: история немецкого концерна, гаражные LPU 40, промышленные SPU F42 и SPU 67 Thermo, теплоизоляция, калитки и автоматика.</description>
+    </item>
+    <item>
+      <title>Секционные ворота Ryterna: история производителя и серии R40, TL, TLP</title>
+      <link>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/sektsionnye/proizvoditeli/riterna/</guid>
+      <description>Разбор секционных ворот Ryterna: литовский производитель из Каунаса, серии R40 на пружинах растяжения и TL на торсионах, панели 40 и 80 мм, производство в Твери.</description>
     </item>
     <item>
       <title>Секционные ворота Zaiger: история бренда и серии Classic ECO, TOP, PRO</title>
